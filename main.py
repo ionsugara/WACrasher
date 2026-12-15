@@ -327,7 +327,7 @@ def main():
     os.system("cls") # Clear Terminal agar CMD berwarna
     autoketik(f"Selamat datang di {merah}WaCrasher")
     print(f"""{kuning}Author      : {hijau}Spectre
-{kuning}Github      : {merah}github.com/ion404
+{kuning}Github      : {merah}github.com/ionsugara""")
     # Contoh : 089508226367
     print(nomor := input(f"{hijau}Masukkan Nomor Target: {putih}")) # Walrus Operator untuk inputan Nomor Target
     start(nomor,0) # Memulai Tools
